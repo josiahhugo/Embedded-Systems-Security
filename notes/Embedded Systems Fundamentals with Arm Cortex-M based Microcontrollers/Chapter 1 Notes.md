@@ -1,1 +1,2 @@
-Embedded comouters use specialized *integrated circuits (ICs)* called microcontrollers that have features to simplify the monitoring and control of a system
+Embedded computers use specialized *integrated circuits (ICs)* called microcontrollers that have features to simplify the monitoring and control of a system.
+A *microcontroller unit (MCU)* has a *central processing unit (CPU)* that runs a program made of instructions. 
