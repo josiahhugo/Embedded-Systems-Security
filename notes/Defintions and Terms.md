@@ -1,4 +1,4 @@
-[[#^302bcd|Integrated Circuits (IC)]]: Electronic circuit with components built into a single piece of silicon, enabling extreme miniaturization, mass production, and cost reduction.  ^302bcd
+[[Chapter 1 Notes#^integrated|Integrated Circuits (IC)]]: Electronic circuit with components built into a single piece of silicon, enabling extreme miniaturization, mass production, and cost reduction.  ^302bcd
 
 **Microcontroller unit (MCU)**: Integrated circuit containing CPU, peripherals, support circuits, and often memory
 
