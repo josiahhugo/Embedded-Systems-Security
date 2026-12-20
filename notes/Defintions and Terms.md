@@ -2,6 +2,6 @@
 
 **Microcontroller unit (MCU)**: Integrated circuit containing CPU, peripherals, support circuits, and often memory
 
-Central processing unit (CPU): Hardware circuit that executes a program's instructions
+**Central processing unit (CPU)**: Hardware circuit that executes a program's instructions
 
 Instruction: Command for process to execute. Consists of an operation and zero or more operands. 
