@@ -1,0 +1,1 @@
+Integrated Circuits (IC): Electronic circuit with components built into a single piece of silicon, enabling extreme mini
