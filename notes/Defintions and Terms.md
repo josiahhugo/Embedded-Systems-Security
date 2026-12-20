@@ -4,4 +4,4 @@
 
 **Central processing unit (CPU)**: Hardware circuit that executes a program's instructions
 
-Instruction: Command for process to execute. Consists of an operation and zero or more operands. 
+**Instruction**: Command for process to execute. Consists of an operation and zero or more operands. 
