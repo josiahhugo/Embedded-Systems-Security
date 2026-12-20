@@ -1,0 +1,1 @@
+Embedded comouters use specialized *integrated circuits (ICs)* called microcontrollers that have features to simplify the monitoring and control of a system
