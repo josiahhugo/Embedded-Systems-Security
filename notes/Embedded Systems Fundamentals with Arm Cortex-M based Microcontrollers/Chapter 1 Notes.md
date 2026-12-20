@@ -4,5 +4,5 @@ Embedded computers use specialized [[Defintions and Terms#^302bcd|integrated cir
 
 A [[Defintions and Terms#^66ef40|microcontroller unit (MCU)]] has a [[Defintions and Terms#^0769b3|central processing unit (CPU)]] that runs a program made of [[Defintions and Terms#^7f52d7|instructions]]. 
 
-MCUs make it easier to add complex/advanced control methods at a cheap cost since MCU's are produced in high volumes, and because they include circuits to interface with the system which overall simplifys hardware development effort and circuit complexity. 
+MCUs make it easier to add complex/advanced control methods at a cheap cost since MCU's are produced in high volumes, and because they include circuits to interface with the system which overall simplifies hardware development effort and circuit complexity. MCU's allow us to customize the computer to our application by writing software and designing simple hardware to interface with the system. Overall, MCUs make it easier to add other useful features to improve and differentiate products. 
 ## How to Embed a Computer?
