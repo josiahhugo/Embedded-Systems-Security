@@ -35,6 +35,8 @@ Other examples from the txtbook:
 
 ### Hardware Inside
 Embedded systems consist of more than just a microcontroller
-Ex from quadcopter:
+Example from quadcopter:
 - [[Defintions and Terms#^0b3453|Printed circuit board (PCB)]] that has the MCU and acceleration & rotation sensors
 - Corners of PCB have 4 [[Defintions and Terms#^88c3e6|light-emitting diodes (LEDs)]] and wires to the 4 motors
+
+Embedded system hardware completely depends on the application's requirements
