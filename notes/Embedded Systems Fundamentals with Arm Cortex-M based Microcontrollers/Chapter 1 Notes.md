@@ -19,4 +19,12 @@ Main txtbook example with a computer controller hot plate:
 
 Other examples from the txtbook:
 - quadcopter:
-	- translates wireless user commands into individual moto speed
+	- translates wireless user commands into individual moto speed commands
+	- uses accelermoeters to measure accerleation along three axes
+	- uses gyroscopes to measure rotation (roll, pitch, and yaw)
+	- requires rapid processing and adjustments to maintain stability
+- refridgerator:
+	- monitors and regulates temp
+	- processes user temp settings
+	- controls lighting, ice production, and water dispensing
+	- provides open door alerts and filters replacemnt 
