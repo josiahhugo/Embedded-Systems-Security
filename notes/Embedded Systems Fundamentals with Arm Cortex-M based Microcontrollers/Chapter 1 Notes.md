@@ -34,4 +34,6 @@ Other examples from the txtbook:
 	- provides open door alerts and filters replacement notifications
 
 ### Hardware Inside
-PCB th
+Quadcopter example:
+- Printed circuit board that has the MCU and acceleration & rotation sensors
+- Corners of PCB
