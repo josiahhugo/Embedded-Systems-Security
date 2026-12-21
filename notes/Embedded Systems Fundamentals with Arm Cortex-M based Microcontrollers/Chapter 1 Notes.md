@@ -35,5 +35,5 @@ Other examples from the txtbook:
 
 ### Hardware Inside
 Quadcopter example:
-- [[Defintions and Terms|Printed circuit board (PCB)]] that has the MCU and acceleration & rotation sensors
-- Corners of PCB have 4 light-emitting diodes (LEDs) and wires to the 4 motors
+- [[Defintions and Terms#^0b3453|Printed circuit board (PCB)]] that has the MCU and acceleration & rotation sensors
+- Corners of PCB have 4 [[Defintions and Terms#^88c3e6|light-emitting diodes (LEDs)]] and wires to the 4 motors
