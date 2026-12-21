@@ -5,3 +5,6 @@
 **Central processing unit (CPU)**: Hardware circuit that executes a program's instructions ^0769b3
 
 **Instruction**: Command for process to execute. Consists of an operation and zero or more operands.  ^7f52d7
+
+
+**Printed Circuit Board (**
