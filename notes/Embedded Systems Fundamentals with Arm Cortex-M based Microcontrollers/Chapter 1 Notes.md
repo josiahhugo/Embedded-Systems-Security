@@ -40,3 +40,5 @@ Example from quadcopter:
 - Corners of PCB have 4 [[Defintions and Terms#^88c3e6|light-emitting diodes (LEDs)]] and wires to the 4 motors
 
 Embedded system hardware completely depends on the application's requirements
+
+## Typical Embedded Systems Software Operations
