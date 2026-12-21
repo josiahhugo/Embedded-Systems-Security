@@ -10,6 +10,9 @@ Main cost for embedded systems is the development of the control software instea
 ## How to Embed a Computer & Examples of Embedded Systems
 An embedded computer can be integrated into a device to monitor its current state, process inputs, and control outputs where a MCU usually serves as the controller. 
 
+Main idea is: **input --> processing --> output**
+Embedded systems use sensors to collect info, use microcontrollers to
+
 Main txtbook example with a computer controller hot plate:
 - **Input**: Temperature control knob (desired temp) and temp sensor (actual temp)
 - **Processing**: MCU reads inputs and calculates the difference between the desired and actual temps and then determines how to adjust the heating element
@@ -20,11 +23,11 @@ Main txtbook example with a computer controller hot plate:
 Other examples from the txtbook:
 - quadcopter:
 	- translates wireless user commands into individual moto speed commands
-	- uses accelermoeters to measure accerleation along three axes
+	- uses accelerometers to measure accerleation along three axes
 	- uses gyroscopes to measure rotation (roll, pitch, and yaw)
 	- requires rapid processing and adjustments to maintain stability
 - refridgerator:
 	- monitors and regulates temp
 	- processes user temp settings
 	- controls lighting, ice production, and water dispensing
-	- provides open door alerts and filters replacemnt 
+	- provides open door alerts and filters replacement notifications
