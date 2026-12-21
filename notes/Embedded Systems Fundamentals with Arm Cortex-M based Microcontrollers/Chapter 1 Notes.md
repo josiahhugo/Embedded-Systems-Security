@@ -11,7 +11,8 @@ Main cost for embedded systems is the development of the control software instea
 An embedded computer can be integrated into a device to monitor its current state, process inputs, and control outputs where a MCU usually serves as the controller. 
 
 Main idea is: **input --> processing --> output**
-Embedded systems use sensors to collect info, use microcontrollers to
+
+Embedded systems use sensors to collect info, use microcontrollers to make decisions, and actuators to interact with the physical environment in which their design requirements vary depending on functionality, power, timing, and hardware constraints
 
 Main txtbook example with a computer controller hot plate:
 - **Input**: Temperature control knob (desired temp) and temp sensor (actual temp)
@@ -31,3 +32,5 @@ Other examples from the txtbook:
 	- processes user temp settings
 	- controls lighting, ice production, and water dispensing
 	- provides open door alerts and filters replacement notifications
+
+### Hardware Inside
