@@ -8,4 +8,4 @@ MCUs make it easier to add complex/advanced control methods at a cheap cost sinc
 
 Main cost for embedded systems is the development of the control software instead of the hardware itself. 
 ## How to Embed a Computer & Examples of Embedded Systems
-Based on the examples in the textbook, 
+An embedded computer can be integrated into a device to monitor its current state, process inputs, and control outputs where a MCU usually serves as the controller. 
