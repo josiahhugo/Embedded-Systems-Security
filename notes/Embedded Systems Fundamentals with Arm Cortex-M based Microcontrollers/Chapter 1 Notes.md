@@ -34,3 +34,4 @@ Other examples from the txtbook:
 	- provides open door alerts and filters replacement notifications
 
 ### Hardware Inside
+PCB th
