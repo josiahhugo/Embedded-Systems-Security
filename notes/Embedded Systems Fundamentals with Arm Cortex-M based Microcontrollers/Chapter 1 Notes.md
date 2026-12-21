@@ -43,4 +43,4 @@ Example from quadcopter:
 Embedded system hardware completely depends on the application's requirements
 ## Typical Embedded Systems Software Operations
 To do work, embedded systems perform one or more types of operations:
-- **Closed-loop control**: contorlling an output variable based on one or more input measurements
+- **Closed-loop control**: controlling an output variable based on one or more input measurements
