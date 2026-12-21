@@ -37,3 +37,5 @@ Other examples from the txtbook:
 Quadcopter example:
 - [[Defintions and Terms#^0b3453|Printed circuit board (PCB)]] that has the MCU and acceleration & rotation sensors
 - Corners of PCB have 4 [[Defintions and Terms#^88c3e6|light-emitting diodes (LEDs)]] and wires to the 4 motors
+- Radio interface chip is hidden underneath the white glue and silver cylinder to the right of the MCU and sensors
+- Most of the 
