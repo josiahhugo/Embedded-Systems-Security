@@ -7,4 +7,5 @@ A [[Defintions and Terms#^66ef40|microcontroller unit (MCU)]] has a [[Defintions
 MCUs make it easier to add complex/advanced control methods at a cheap cost since MCU's are produced in high volumes, and because they include circuits to interface with the system which overall simplifies hardware development effort and circuit complexity. MCU's allow us to customize the computer to our application by writing software and designing simple hardware to interface with the system and overall make it easier to add other useful features to improve and differentiate products. 
 
 Main cost for embedded systems is the development of the control software instead of the hardware itself. 
-## How to Embed a Computer?
+## How to Embed a Computer & Examples of 
+Based on the examples in the textbook, 
