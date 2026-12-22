@@ -46,3 +46,5 @@ To do work, embedded systems perform one or more types of operations:
 - **Closed-loop control**: controlling an output variable based on one or more input measurements
 	- there are more sophisticated control methods that consider the size of the error (desired value - actual measured value), how quickly it's changing, and how long it has lasted
 - **Sequencing**: controlling an output through a sequence of steps
+- **Signal Conditioning and Process**: used to average together multiple sensor readings or filter out noise from motors or other devices
+- **Communications and Networkign:**
