@@ -50,4 +50,5 @@ To do work, embedded systems perform one or more types of operations:
 - **Communications and Networking:** allow the device to interact with subsystems or other systems
 
 ## Embedded System Attributes
-They impa
+What impacts they have on software & hardware and the different design approaches & decisions they lead to
+### Interfacing with I/O
