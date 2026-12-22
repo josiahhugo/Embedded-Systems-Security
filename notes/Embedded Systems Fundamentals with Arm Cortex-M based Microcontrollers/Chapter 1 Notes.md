@@ -48,3 +48,6 @@ To do work, embedded systems perform one or more types of operations:
 - **Sequencing**: controlling an output through a sequence of steps
 - **Signal Conditioning and Process**: used to average together multiple sensor readings or filter out noise from motors or other devices
 - **Communications and Networking:** allow the device to interact with subsystems or other systems
+
+## Embedded System Attributes
+They impa
